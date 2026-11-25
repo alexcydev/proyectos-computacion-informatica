@@ -1,4 +1,4 @@
-| Proyecto | De qué trata | Qué se practica | Tecnologías |
+| Proyecto | Descripción | Conceptos | Tecnologías |
 |---|---|---|---|
 | [elecciones-csst-sql](./elecciones-csst-sql) | Base de datos que modela el proceso de elecciones del Comité de Seguridad y Salud en el Trabajo, a partir de un cronograma real | Modelado relacional · Integridad de datos (CHECK, UNIQUE, claves) · Vistas y procedimientos con manejo de errores | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white) |
 | [lima-tours-html-css](./lima-tours-html-css) | Sitio web de una agencia de turismo ficticia en Lima, con destinos y paquetes. Evolución: [lima-tours-web](https://github.com/cy-alexander/lima-tours-web) | HTML semántico · CSS modular · Flexbox | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white) |
