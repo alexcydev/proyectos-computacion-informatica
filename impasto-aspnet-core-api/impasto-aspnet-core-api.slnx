@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Impasto.Api/Impasto.Api.csproj" />
+  <Project Path="Impasto.Web/Impasto.Web.csproj" />
+</Solution>
